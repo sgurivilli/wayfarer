@@ -1,0 +1,22 @@
+{
+  "appId": "com.sgurivilli.wayfarer",
+  "appName": "Wayfarer",
+  "webDir": "www",
+  "backgroundColor": "#0f9d8a",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0f9d8a",
+    "scrollEnabled": false
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#0f9d8a",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "overlaysWebView": true,
+      "style": "DEFAULT"
+    }
+  }
+}
